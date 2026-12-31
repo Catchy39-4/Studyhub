@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.pages.studyhub_401.twa",
+        "sha256_cert_fingerprints": ["D2:61:2E:B6:C6:D8:B1:67:AB:B0:AC:36:C0:BF:D1:3E:FD:81:90:D0:97:F1:91:4E:45:73:8B:2E:FE:9C:97:26"]
+      }
+    }]
